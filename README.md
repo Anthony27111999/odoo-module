@@ -1,2 +1,3 @@
-# ai-document-assistant
-Python, Django y Postgres
+# Modulo para primera gestion de solicitudes
+- CRUD de peticiones
+- Mensaje a Whatsapp
